@@ -1,4 +1,4 @@
-This is new one copy # SQL - Data Analysis - Healthcare Dataset 
+# SQL - Data Analysis - Healthcare Dataset 
 ![SQL](https://img.shields.io/badge/Language-%20SQL-yellow/Workbench)
 ![SQL](https://img.shields.io/badge/Workbench-%20MySQL-green)
 
